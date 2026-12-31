@@ -1,0 +1,23 @@
+# The content of each image. The style and the icons live in SVN11X/standards. Never edit an SVG by hand.
+# From a clone of standards: python scripts/diagrams.py build --folder ../whiteboard_bridge/docs/images
+
+diagrams:
+  capture-board:
+    format: capture
+    file: board
+    date: 2026-12-30
+    title: {es: "¿Cómo se ve una pizarra?", en: "What does a board look like?"}
+    alt:
+      es: "Una pizarra de Whiteboard Bridge con un diagrama de un proceso: inicio, definir tarea, una decisión y sus dos caminos."
+      en: "A Whiteboard Bridge board, in Spanish, with a process diagram: start, define task, a decision and its two paths."
+
+  copy-flow:
+    format: steps
+    title: {es: "¿Cómo llega a Microsoft?", en: "How does it get to Microsoft?"}
+    alt:
+      es: "Dibujas en la página, copias los objetos y los pegas a mano en Microsoft Whiteboard."
+      en: "You draw on the page, copy the objects and paste them by hand in Microsoft Whiteboard."
+    cards:
+      - {role: work, icon: change, es: ["Dibujas", "en la página"], en: ["You draw", "on the page"]}
+      - {role: neutral, icon: copy, es: ["Copias", "lo que elijas"], en: ["You copy", "what you pick"]}
+      - {role: person, icon: slides, es: ["Pegas", "en Whiteboard"], en: ["You paste", "in Whiteboard"]}
